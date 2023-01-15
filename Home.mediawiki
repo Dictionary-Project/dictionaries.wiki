@@ -1,1 +1,81 @@
-Welcome to Dictionaries wiki:
+Welcome to the Documentation Book. Anything that isn't content and needs to be documented will go here. This book is sorted into chapters and then the articles that relate to those chapters.
+
+* [[Frequently Asked Questions]]
+'''Chapter 1: Introduction'''
+* [[About Us]]
+* [[GitHub Guidelines]]
+* [[Wiki Guidelines]]
+* [[Terminology]]
+'''Chapter 2: Creating Content'''
+* [[How to create Dictionaries or Content]]
+* [[Moving works onto GitHub]]
+* [[Making sure your works are Project Dictionary compatible]]
+* [[Licensing your works]]
+* [[Importing existing content]]
+'''Chapter 3: Contribution'''
+* [[How to contribute on GitHub]]
+** [[Editing other people works]]
+** [[Editing existing or in the works content]]
+** [[Editing new publications]]
+* [[How to contribute on Dictionary Wiki]]
+** [[Creating new wiki pages]]
+** [[Understanding Miraheze and Mediawiki]]
+** [[Editing wiki pages]]
+** [[MediaWiki support]]
+'''Chapter 4:''' '''GitHub "Lower" Contributor guides'''
+* [[How to make an issue]]
+* [[About our GitHub Discussions]]
+'''Chapter 5: Translation'''
+* [[Content translation guide]]
+** [[Translation guide specified for Dictionaries]]
+** [[Translation guide specified for multi-lingual works]]
+** [[Translation guide specified for licenses]]
+* [[How to become a translator]]
+* [[Support a language for translation]]
+'''Chapter 6: Licensing'''
+* [[Open Source Content]]
+* [[Different licenses used]]
+* [[Content re-distribution]]
+* [[Content in Education]]
+'''Chapter 7: Publications'''
+* [[Publications]]
+** We aim to have 500 publications
+** [[Publications Info]]
+* [[Getting Published]]
+* [[Documentation for a Publication]]
+'''Chapter 8: Support for OS and Devices'''
+* [[Mobile Support]]
+** [[Our work on making publications mobile support]]
+** [[Join the Mobile Testing Program]]
+** [[Become a mobile supporting contributor]]
+* [[Old and phased device Support]]
+** [[Support for generally old devices]]
+** [[Support for no longer supported devices by creator]]
+** [[Old Devices Testing Program]]
+* [[Operating System Support]]
+** [[Support for Linux based OS]]
+** [[Support for Windows]]
+*** [[Support for Windows 10 and 11]]
+*** [[Support for Windows 7]]
+*** [[Support for older Windows OS]]
+** [[Support for MacOS]]
+'''Chapter 9: File Supports'''
+* [[Manual File Data Transfer Program]]
+* [[Files we want to support]]
+'''Chapter 10: Storage and Metadata'''
+* [[Being storage efficient on GitHub]]
+** [[Zipping files and supported zips]]
+** [[Making images low quality]]
+** [[Other file formats storage efficiency]]
+* [[Storage efficiency on Miraheze]]
+* [[Metadata Tutorial]]
+'''Chapter 11: Polishing and Refinement'''
+* [[Polishing Publications Guide]]
+** [[Polishing Languages]]
+** [[Polishing Licenses and Legal]]
+* [[Releasing polished publications]]
+'''Chapter 12: Miraheze'''
+* [[Dictionary Wiki and Miraheze]]
+
+'''Conclusion (for now):'''
+* [[Conclusion]]
