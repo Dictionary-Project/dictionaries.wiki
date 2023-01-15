@@ -1,0 +1,4 @@
+On Github, file storage efficiency and saving is very important as large files need Git LFS, and github limits repositories to 2 guys free if they exceed space without LFS. Due to this, we expect all contributors and developers to become masters of storage efficiency on Github, and utilise this guide as much as possible.
+
+You can save space through one of the most common methods which is zippinga folder. All your data so be saved at original quality but encoded differently to reduce space by a few percent, or maybe by even a large chunk. You can read our articles on this which is linked below.
+* [[Zipping files and supported zios]]
