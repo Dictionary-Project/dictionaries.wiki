@@ -1,25 +1,25 @@
 Some questions that may be frequently asked, or that are to common to answer. If you want to ask more questions that are not on this list or covered by the Documentation, then visit our discussions page and go onto the "Q&A" tab.
 
-**What is an Dictionary?**
+'''What is an Dictionary?'''
 * Even though this may seem like a silly question, it is not - also read [[Terminology]]
 * A dictionary is the name for a piece of content, not just only an actual dictionary - this can include any other files
 
-**Are the dictionaries or content copyright?**
+'''Are the dictionaries or content copyright?'''
 * None of the dictionaries, or any other content, on here is copyright
 * All dictionaries are under a license - make sure you read this license carefully before using the dictionary
 
-**Does that mean I can use them however I want?**
+'''Does that mean I can use them however I want?'''
 * No, as said before, the  dictionaries have licenses that must be followed - make sure to read them
 
-**How do I contribute?**
+'''How do I contribute?'''
 * On GitHub: visit our [[How to Contribute on GitHub]] page and its sub articles
 * On Wiki: visit our [[How to Contribute on Dictionary Wiki]] and its sub articles
 
-**How can I create a dictionary?**
+'''How can I create a dictionary?'''
 * Visit our guide [[How to Create Dictionaries or Content]]
 
-**How do I import content onto GitHub?**
+'''How do I import content onto GitHub?'''
 * Visit our guide [[Moving works onto GitHub]] and also [[Making sure you works are Project Dictionary compatible]]
 
-**Can I become a translator?**
+'''Can I become a translator?'''
 * Yes, visit our [[Documentation]] page and scroll down to Chapter 5 - it contains many guides on being a translator
