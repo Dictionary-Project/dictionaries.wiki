@@ -1,0 +1,2 @@
+**Who are we?**
+We are Project Dictionary, or Dictionary Project. Our aim is to archive as much useful content as possible and provide them for offline use, while polishing, refining and translating them.
